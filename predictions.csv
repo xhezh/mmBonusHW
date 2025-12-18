@@ -1,0 +1,51 @@
+document_id,entity,gold_answer,pred,model
+brexit_ru.txt_file_1000,Brexit,EVT,EVT,LinearSVC
+brexit_ru.txt_file_1000,The Guardian,PRO,PER,LinearSVC
+brexit_ru.txt_file_1000,Борис Джонсон,PER,PER,LinearSVC
+brexit_ru.txt_file_1000,Бориса Джонсона,PER,PER,LinearSVC
+brexit_ru.txt_file_1000,Бориса,PER,PER,LinearSVC
+brexit_ru.txt_file_1000,Великобритании,LOC,LOC,LinearSVC
+brexit_ru.txt_file_1000,Джонсон,PER,PER,LinearSVC
+brexit_ru.txt_file_1000,Дэвид Дэвис,PER,PER,LinearSVC
+brexit_ru.txt_file_1000,ЕС,ORG,ORG,LinearSVC
+brexit_ru.txt_file_1000,МИД Соединенного Королевства,ORG,ORG,LinearSVC
+brexit_ru.txt_file_1000,Подробности.ua,PRO,PER,LinearSVC
+brexit_ru.txt_file_1000,Стив Бейкер,PER,PER,LinearSVC
+brexit_ru.txt_file_1000,Тереза Мэй,PER,PER,LinearSVC
+brexit_ru.txt_file_1000,УНН,ORG,PER,LinearSVC
+brexit_ru.txt_file_1004,Brexit,EVT,PER,LinearSVC
+brexit_ru.txt_file_1004,Борис Джонсон,PER,PER,LinearSVC
+brexit_ru.txt_file_1004,Германии,LOC,ORG,LinearSVC
+brexit_ru.txt_file_1004,Джонсон,PER,PER,LinearSVC
+brexit_ru.txt_file_1004,Джонсона,PER,PER,LinearSVC
+brexit_ru.txt_file_1004,Дэвид Дэвис,PER,PER,LinearSVC
+brexit_ru.txt_file_1004,Дэвис,PER,PER,LinearSVC
+brexit_ru.txt_file_1004,ЕС,ORG,ORG,LinearSVC
+brexit_ru.txt_file_1004,Евросоюзом,ORG,PER,LinearSVC
+brexit_ru.txt_file_1004,Западных Балкан,LOC,PER,LinearSVC
+brexit_ru.txt_file_1004,Консервативной партии,ORG,ORG,LinearSVC
+brexit_ru.txt_file_1004,Лондоне,LOC,LOC,LinearSVC
+brexit_ru.txt_file_1004,МИД Великобритании,ORG,PER,LinearSVC
+brexit_ru.txt_file_1004,МИД,ORG,PER,LinearSVC
+brexit_ru.txt_file_1004,Мэй,PER,PER,LinearSVC
+brexit_ru.txt_file_1004,Польши,LOC,ORG,LinearSVC
+brexit_ru.txt_file_1004,ТАСС,ORG,PER,LinearSVC
+brexit_ru.txt_file_1004,Терезы Мэй,PER,PER,LinearSVC
+brexit_ru.txt_file_1011,Brexit,EVT,EVT,LinearSVC
+brexit_ru.txt_file_1011,The Guardian,PRO,PRO,LinearSVC
+brexit_ru.txt_file_1011,Борис Джонсон,PER,PER,LinearSVC
+brexit_ru.txt_file_1011,Бориса Джонсона,PER,PER,LinearSVC
+brexit_ru.txt_file_1011,Борисом Джонсоном,PER,PER,LinearSVC
+brexit_ru.txt_file_1011,Великобританией,LOC,ORG,LinearSVC
+brexit_ru.txt_file_1011,Великобритании,LOC,LOC,LinearSVC
+brexit_ru.txt_file_1011,Джонсона,PER,PER,LinearSVC
+brexit_ru.txt_file_1011,Джонсоном,PER,PER,LinearSVC
+brexit_ru.txt_file_1011,Дэвид Дэвис,PER,PER,LinearSVC
+brexit_ru.txt_file_1011,Дэвисом,PER,ORG,LinearSVC
+brexit_ru.txt_file_1011,ЕС,ORG,ORG,LinearSVC
+brexit_ru.txt_file_1011,Евросоюза,ORG,ORG,LinearSVC
+brexit_ru.txt_file_1011,Мэй,PER,PER,LinearSVC
+brexit_ru.txt_file_1011,Палате общин,ORG,PER,LinearSVC
+brexit_ru.txt_file_1011,Тереза Мэй,PER,PER,LinearSVC
+brexit_ru.txt_file_1011,Терезу Мэй,PER,PER,LinearSVC
+brexit_ru.txt_file_1011,Терезы Мэй,PER,PER,LinearSVC
